@@ -343,7 +343,7 @@
     "@@rules_elisp+//elisp:extensions.bzl%elisp": {
       "general": {
         "bzlTransitiveDigest": "8WQAxsdlS3Nxg+FCqJ4HkzoXceoCTWRgF8gQFD8NYnQ=",
-        "usagesDigest": "u7C49NeqgE71oQtLhNEa2TTZrkWjOCKdZijT2bS8j5c=",
+        "usagesDigest": "qQZE9n2ISs3HITVJhBidKkjz7/A9XsLfdYY0OPftY2E=",
         "recordedInputs": [
           "REPO_MAPPING:rules_elisp+,bazel_skylib bazel_skylib+"
         ],
