@@ -19,6 +19,6 @@ bazel_dep(name = "buildifier_prebuilt", version = "10.3.0.1", dev_dependency = T
 bazel_dep(name = "phst_merge_bazel_lockfiles", dev_dependency = True)
 git_override(
     module_name = "phst_merge_bazel_lockfiles",
-    commit = "721649da728a66a86bdcf2865151f4f849725114",
+    commit = "c321e9f26f4ea20b789641680c7cfc8cda568cca",
     remote = "https://github.com/phst/merge-bazel-lockfiles.git",
 )
